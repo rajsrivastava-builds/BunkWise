@@ -10,14 +10,20 @@ Schedule: weekly class timetable with breaks and holidays, a "Next class" card, 
 Marks: mid-semester and end-semester marks per subject, with the end-sem score you need to reach your goal
 CGPA calculator: semester-wise SGPA, overall CGPA, 10-point or 4-point scale, and a target planner for next semester
 Profile: your name and university, shown on the home header
+
+
 Backup and restore: download all your data as a file and load it back on any device
 Add to Home Screen: installs like an app and works offline
-How to use
+
+
+How to use:
 Open the live link on your phone.
 Add your subjects in the Attendance tab. They appear automatically in the other tabs.
 Add assignments and quizzes in Work, your timetable in Schedule, and your results in Marks.
 Open Me to enter your profile and download a backup.
-Install on your phone
+
+
+Install on your phone:
 iPhone (Safari): tap Share, then Add to Home Screen
 Android (Chrome): tap the menu, then Install app or Add to Home screen
 Privacy
